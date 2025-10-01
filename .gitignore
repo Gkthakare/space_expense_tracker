@@ -1,0 +1,13 @@
+# Flutter
+build/
+.flutter-plugins
+.packages
+.pub-cache
+.pub/
+*.lock
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
